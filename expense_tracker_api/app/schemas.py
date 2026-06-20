@@ -22,5 +22,4 @@ class ExpenseUpdate(BaseModel):
 
 class ExpenseResponse(ExpenseBase):
     id: uuid.UUID
-
     model_config = ConfigDict(from_attributes=True)
