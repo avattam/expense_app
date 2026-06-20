@@ -1,0 +1,38 @@
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Python virtual environment
+expense_tracker_api/.venv/
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache / compilation
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Frontend dependencies and builds
+expense-tracker/node_modules/
+expense-tracker/.next/
+expense-tracker/out/
+node_modules/
+.next/
+out/
+
+# Environment configurations
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
